@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Register</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="hero">
+
+        <div class="glass-card">
+
+            <h2>Create Account</h2>
+
+            <br>
+
+            <form onsubmit="registerUser(event)">
+
+                <input type="text"
+                    id="name"
+                    placeholder="Enter Name"
+                    required>
+
+                <br><br>
+
+                <input type="email"
+                    id="register-email"
+                    placeholder="Enter Email"
+                    required>
+
+                <br><br>
+
+                <input type="password"
+                    id="register-password"
+                    placeholder="Create Password"
+                    required>
+
+                <br><br>
+
+                <button class="primary-btn">
+                    Register
+                </button>
+
+                <br><br>
+
+                <p id="register-message"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- Dashboard Layout -->
+    <!-- ========================================= -->
+
+    <div class="dashboard-box">
+
+
+        <!-- ========================================= -->
+        <!-- Sidebar -->
+        <!-- ========================================= -->
+
+        <div class="sidebar">
+
+            <h2>
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                SecureShare
+
+            </h2>
+
+            <ul>
+
+                <li class="active">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Dashboard
+                </li>
+
+                <li onclick="window.location.href='upload.html'">
+
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                    Upload Files
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                    Manage Files
+
+                </li>
+
+                <li onclick="window.location.href='logs.html'">
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    Activity Logs
+
+                </li>
+
+                <li onclick="window.location.href='contact.html'">
+
+                    <i class="fa-solid fa-address-book"></i>
+
+                    Contact
+
+                </li>
+
+                <li onclick="logoutUser()">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- ========================================= -->
+        <!-- Main Dashboard -->
+        <!-- ========================================= -->
+
+        <div class="dashboard-main">
+
+
+            <!-- Topbar -->
+
+            <div class="topbar">
+
+                <input type="text"
+                    placeholder="Search documents...">
+
+                <div class="profile">
+
+                    <i class="fa-solid fa-bell"
+                        onclick="showNotification()"></i>
+
+                    <img src="https://i.pravatar.cc/40"
+                        alt="">
+
+                </div>
+
+            </div>
+
+
+            <!-- Welcome -->
+
+            <br>
+
+            <h1>
+                Welcome Back, Admin
+            </h1>
+
+            <p>
+                Monitor uploads, users and security activities.
+            </p>
+
+
+            <!-- Statistics Cards -->
+
+            <div class="dashboard-cards">
+
+                <div class="dash-card">
+
+                    <h3>Total Files</h3>
+
+                    <h2 class="counter"
+                        data-target="120">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+
+                <div class="dash-card">
+
+                    <h3>Users Active</h3>
+
+                    <h2 class="counter"
+                        data-target="58">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+
+                <div class="dash-card">
+
+                    <h3>Threats Blocked</h3>
+
+                    <h2 class="counter"
+                        data-target="17">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- Recent Files -->
+
+            <br><br>
+
+            <h2>Recent Uploaded Files</h2>
+
+            <br>
+
+            <table width="100%"
+                cellpadding="15">
+
+                <tr style="background:#1e293b;">
+
+                    <th>File Name</th>
+                    <th>Type</th>
+                    <th>Date</th>
+                    <th>Status</th>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>cyber_notes.pdf</td>
+                    <td>PDF</td>
+                    <td>11 May 2026</td>
+                    <td style="color:lightgreen;">
+                        Secured
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>network_lab.docx</td>
+                    <td>DOCX</td>
+                    <td>10 May 2026</td>
+                    <td style="color:lightgreen;">
+                        Secured
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>department_data.zip</td>
+                    <td>ZIP</td>
+                    <td>09 May 2026</td>
+                    <td style="color:orange;">
+                        Scanning
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+    <!-- Notification -->
+
+    <div id="notification">
+
+        Security Alert Checked Successfully
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
